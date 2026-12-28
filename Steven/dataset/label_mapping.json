@@ -1,0 +1,10 @@
+{
+  "anger": 0,
+  "sadness": 1,
+  "joy": 2,
+  "surprise": 3,
+  "love": 4,
+  "sympathy": 5,
+  "fear": 6,
+  "none": 7
+}

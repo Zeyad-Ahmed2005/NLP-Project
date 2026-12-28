@@ -1,0 +1,53 @@
+Metric,Value
+Original dataset size,10065
+Missing values removed,1
+Empty tweets removed,0
+Invalid labels removed,0
+Original conflicting rows removed,16
+Original duplicate rows removed,36
+Tweets containing diacritics,1501
+Tweets containing Tatweel,356
+Tweets containing private Unicode symbols,62
+Leading colons removed,1138
+Modified tweets,6993
+Post-preprocessing conflicting groups,2
+Post-preprocessing conflicting rows removed,5
+Post-preprocessing duplicate rows removed,59
+Final cleaned dataset size,9948
+Remaining exact duplicates,0
+Remaining conflicting labels,0
+Duplicate rows removed,95
+Conflicting rows removed,21
+Final class imbalance ratio,1.4936585365853658
+Near-duplicate candidate pairs,135
+Same-label pairs,130
+Different-label pairs,5
+Cleaning version,V2-Unicode-1
+Diagnostic threshold,0.9
+Cleaned SHA256,e5f5c7cff99ca80aaa24e5a02b1c396911668c82449e84b9ff3c53f3c35eaf62
+Near duplicates SHA256,08cb8b3c45613f0735fa5cc2c54c8942383119a2d65841dd8fc7f3b0d68c2860
+Similarity groups,9828
+Multi-tweet groups,103
+Group threshold,0.9
+Training size,7958
+Train percentage,80.0
+Validation size,994
+Validation percentage,9.99
+Testing size,996
+Test percentage,10.01
+Exact train-validation overlap,0
+Group train-validation overlap,0
+Exact train-test overlap,0
+Group train-test overlap,0
+Exact validation-test overlap,0
+Group validation-test overlap,0
+Cross-split train-validation near pairs,0
+Cross-split train-test near pairs,0
+Cross-split validation-test near pairs,0
+Cross-split near-duplicate candidate pairs,0
+Split key,SGKF10-shuffle-42-0.9-e5f5c7cff99ca80aaa24e5a02b1c396911668c82449e84b9ff3c53f3c35eaf62-08cb8b3c45613f0735fa5cc2c54c8942383119a2d65841dd8fc7f3b0d68c2860
+Split train SHA256,69846d1cfe50615414b5c543539a3139f9804cd15abea5ee5ec586fe57e6a5c8
+Split validation SHA256,b71ab1e4c440c5a99fb85868c711d859bed704b3a0a15e93fe908c577a9b3f64
+Split test SHA256,808ccf729686255d17304ae9e1a0eb6c98c63777d93a6ca82ca032e3cb8caa1b
+Split mapping SHA256,15a73eabda171135f1edb3cdd295ece7386da586bdbb684a60d3a2ca2d64588f
+Split groups SHA256,62a8e3d0310e4ee4ab079a65ac47e79ac9646b40085a09f232902bb5fca587fd
